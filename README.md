@@ -9,10 +9,14 @@
   </a>
 </p>
 
+Newport Beach
+
 <p align="center">
   <a href="https://eliottrouvier.github.io">
     <img src="https://raw.githubusercontent.com/eliottrouvier/surf-camera-vision/main/assets/surf_demo_clip3_15s.gif" width="560" alt="Surf Camera Vision 15s Demo" />
   </a>
 </p>
+
+Huntington Beach filmé depuis le pier par Roberto Togni (merci)
 
 personnal website: **[eliottrouvier.github.io](https://eliottrouvier.github.io)**
