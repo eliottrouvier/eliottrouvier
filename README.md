@@ -9,7 +9,7 @@
   </a>
 </p>
 
-Newport Beach
+Huntington Beach (sept 2026) 
 
 <p align="center">
   <a href="https://eliottrouvier.github.io">
@@ -17,6 +17,6 @@ Newport Beach
   </a>
 </p>
 
-Huntington Beach filmé depuis le pier par Roberto Togni (merci)
+Huntington Beach filmé depuis le pier par Roberto Togni (nov 2026)
 
 personnal website: **[eliottrouvier.github.io](https://eliottrouvier.github.io)**
