@@ -1,6 +1,6 @@
 # Eliott Rouvier
 
-**CentraleSupélec student — AI/ML & Computer Vision** :
+**CentraleSupélec student :
 
 
 <p align="center">
