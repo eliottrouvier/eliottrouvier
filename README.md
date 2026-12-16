@@ -1,7 +1,5 @@
 # Eliott Rouvier
-
-**CentraleSupélec student :
-
+CentraleSupélec student :
 
 <p align="center">
   <a href="https://eliottrouvier.github.io">
