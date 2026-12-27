@@ -9,7 +9,4 @@ CentraleSupélec student :
 
 Huntington Beach (sept 2026) 
 
-
-personnal website: **[eliottrouvier.github.io](https://eliottrouvier.github.io)**
-
 https://eliottrouvier.github.io/schemas-papers/ 
